@@ -171,6 +171,7 @@ Leetcode Practice Questions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0155-min-stack) |
 | [1544-make-the-string-great](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/1544-make-the-string-great) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Bracket Sequences
@@ -310,4 +311,8 @@ Leetcode Practice Questions
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0039-combination-sum) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
