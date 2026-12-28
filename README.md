@@ -39,6 +39,7 @@ Leetcode Practice Questions
 | [0643-maximum-average-subarray-i](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/1732-find-the-highest-altitude) |
@@ -172,6 +173,7 @@ Leetcode Practice Questions
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [1544-make-the-string-great](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/1544-make-the-string-great) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Bracket Sequences
@@ -315,4 +317,8 @@ Leetcode Practice Questions
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Shashwat072007/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
